@@ -6,6 +6,6 @@ from printText import printText
 print("");
 print("-------------------");
 print("Starting")
-printText("test")
+printText("Rood")
 print("Finished")
 print("-------------------");
