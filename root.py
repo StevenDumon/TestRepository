@@ -6,6 +6,7 @@ from printText import printText
 print("");
 print("-------------------");
 print("Starting")
+print("  Working in root")
 printText("Rood")
 print("Finished")
 print("-------------------");
