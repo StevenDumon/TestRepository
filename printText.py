@@ -4,9 +4,12 @@
 
 # define color RED
 CRED = '\033[41m'
-# CRED = '\033[91m'
+# define color RED
+CGREEN = '\033[42m'
 # define end printing in color
 CEND = '\033[0m'
 
 def printText(text):
-    print(CRED + text + CEND)
+    # in branch "Branch Green" we print text in Green, no longer in red
+    # print(CRED + text + CEND)
+    print(CGREEN + text + CEND)
